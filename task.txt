@@ -1,0 +1,17 @@
+উপরের interactive roadmap এ প্রতিটা দিনের কাজ step by step দেওয়া আছে। প্রতিটা task এ click করলে বিস্তারিত instructions আর behind the scene explanation দেখাবে।
+
+**Quick Summary:**
+
+**আজ (Day 2)** — User entity বানাও → CRUD করো → JWT দিয়ে Login/Register → AI কে দিয়ে flow বোঝো।
+
+**Friday রাত** — Role enum যোগ করো user entity তে → দুটো Guard বানাও → User controller admin-only করো → Profile route যোগ করো।
+
+**Saturday** — একটা Interceptor বানাও যেটা সব response কে `{ status, message, data }` format এ wrap করবে।
+
+**Sunday** — Product module, filtering (LIKE query), pagination (skip/take), role-based protection।
+
+**Monday** — Cart + CartItem entity, relation বোঝো (OneToOne, OneToMany), add-to-cart logic।
+
+**Tuesday** — Checkout: cart থেকে order তৈরি, cart clear, admin status update।
+
+**একটা important tip:** Anti-gravity দিয়ে code generate করলেও প্রতিটা file এর কাজ কী সেটা AI কে জিজ্ঞেস করে বুঝে নাও। Code copy করা শেখা না, flow বোঝাটাই আসল।
