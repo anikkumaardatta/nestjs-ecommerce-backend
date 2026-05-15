@@ -1,10 +1,3 @@
-Viewed README.md:128-148
-
-অবশ্যই! আপনার দেওয়া টেক্সটগুলোর ওপর ভিত্তি করে আমি একটি আকর্ষণীয় এবং প্রফেশনাল `README.md` ফাইল তৈরি করে দিচ্ছি। এটি আপনার প্রজেক্টের ভ্যালু অনেক বাড়িয়ে দিবে।
-
-নিচের কোডটি কপি করে আপনার `README.md` ফাইলে বসিয়ে দিন:
-
-```markdown
 # 🛒 NestJS E-commerce Backend
 
 <p align="center">
@@ -21,6 +14,7 @@ Viewed README.md:128-148
 ---
 
 ### 📝 Description
+
 A scalable and production-ready **E-commerce Backend API** built using **NestJS**, **MySQL**, and **TypeORM**. This project implements modern industry standards like **JWT Authentication**, **Role-Based Authorization (RBAC)**, and a modular architecture.
 
 ---
@@ -28,21 +22,25 @@ A scalable and production-ready **E-commerce Backend API** built using **NestJS*
 ## 🚀 Features
 
 ### 🔐 Authentication & Authorization
+
 - **User Registration & Login**: Secure signup and login flow.
 - **JWT Authentication**: Token-based secure access.
 - **Password Hashing**: Uses `bcrypt` for industry-standard security.
 - **RBAC**: Role-Based Access Control (Admin vs User).
 
 ### 👤 User Management
+
 - **Full CRUD**: Manage user records easily.
 - **Profile Management**: Get and update personal profile data.
 - **DTO Validation**: Strict input validation using `class-validator`.
 
 ### 📦 Product & Cart
+
 - **Product APIs**: CRUD with Pagination, Search, and Filtering.
 - **Cart System**: Add, update, and remove items from the shopping cart.
 
 ### 💳 Order & Checkout
+
 - **Order Flow**: Complete checkout process.
 - **Admin Control**: Orders management and status updates by Admin.
 
@@ -79,18 +77,22 @@ src/
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the Repository
+
 ```bash
 git clone https://github.com/anikkumaardatta/nestjs-ecommerce-backend.git
 cd nestjs-ecommerce-backend
 ```
 
 ### 2️⃣ Install Dependencies
+
 ```bash
 npm install
 ```
 
 ### 3️⃣ Setup Environment Variables
+
 Create a `.env` file in the root directory:
+
 ```env
 PORT=3000
 
@@ -108,22 +110,25 @@ JWT_EXPIRES_IN=7d
 
 ## ▶️ Running the Project
 
-| Mode | Command |
-| :--- | :--- |
-| **Development** | `npm run start:dev` |
-| **Build** | `npm run build` |
-| **Production** | `npm run start:prod` |
+| Mode            | Command              |
+| :-------------- | :------------------- |
+| **Development** | `npm run start:dev`  |
+| **Build**       | `npm run build`      |
+| **Production**  | `npm run start:prod` |
 
 ---
 
 ## 📘 API Documentation
+
 Once the server is running, you can access the interactive **Swagger UI** at:
 👉 [http://localhost:3000/api](http://localhost:3000/api)
 
 ---
 
 ## 🔐 API Response Format
+
 We follow a consistent response structure:
+
 ```json
 {
   "status": true,
@@ -135,12 +140,14 @@ We follow a consistent response structure:
 ---
 
 ## 👤 Available Roles
+
 - `admin`: Full access to users, products, and orders.
 - `user`: Access to profile, products, and personal orders.
 
 ---
 
 ## 📌 Future Roadmap
+
 - [ ] Payment Gateway Integration (Stripe/SSLCommerz)
 - [ ] Email Verification & Password Recovery
 - [ ] Refresh Token Implementation
@@ -150,15 +157,19 @@ We follow a consistent response structure:
 ---
 
 ## 📄 License
+
 This project is licensed under the **MIT License**.
 
 ---
 
 ## 👨‍💻 Author
+
 **Anik Kumar Datta**
+
 - GitHub: [@anikkumaardatta](https://github.com/anikkumaardatta)
 - LinkedIn: [Anik Datta](https://www.linkedin.com/in/anik-datta/)
 
 ---
+
 <p align="center">Made with ❤️ using NestJS</p>
 ```
